@@ -1,0 +1,11 @@
+APA
+
+Rhodes, E. P. (2025, May 15). Measuring the Human Experience of AI in the Workplace. https://doi.org/10.17605/OSF.IO/TXVY6
+
+MLA
+
+Rhodes, Eric P. “Measuring the Human Experience of AI in the Workplace.” OSF, 15 May 2025. Web.
+
+Chicago
+
+Rhodes, Eric P. 2025. “Measuring the Human Experience of AI in the Workplace.” OSF. May 15. doi:10.17605/OSF.IO/TXVY6.

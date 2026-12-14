@@ -1,0 +1,4 @@
+# Preserve source bytes, including Markdown line endings and CSV quoting.
+research/** -text
+licenses/** -text
+documentation/archive-manifest.csv -text

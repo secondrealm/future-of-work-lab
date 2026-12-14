@@ -1,0 +1,24 @@
+.DS_Store
+.vercel/
+.env
+.env.*
+node_modules/
+
+# Keep preservation exports and unreviewed CSVs outside Git.
+/OSF-archives/
+**/osf-record/
+**/osf-wiki/
+*.zip
+*.csv
+!research/04-working-paper/data/raw/AI_Work_Survey_Phase2_CleanRecodedAnonymizedHumanReadable_v1.csv
+!research/04-working-paper/data/raw/AI_Work_Survey_Phase2_CleanRecodedAnonymizedComputerReadable_v1.csv
+!research/04-working-paper/data/derived/open_ended_with_ai_risk_index.csv
+!research/04-working-paper/data/derived/clustered_data.csv
+!research/04-working-paper/data/derived/AI_Work_Survey_Phase2_WithIndices_Updated.csv
+!research/04-working-paper/data/derived/AI_Work_Survey_Phase2_WithIndices.csv
+!research/04-working-paper/data/derived/AI_Work_Survey_Phase2_ClusterData.csv
+!documentation/archive-manifest.csv
+!research/04-working-paper/data/codebook/AI_Work_Survey_Codebook_v9.csv
+!research/04-working-paper/data/codebook/battery_scale_diagnostics_v2.csv
+!research/04-working-paper/data/codebook/cluster_labeling_key.csv
+!research/04-working-paper/data/codebook/item_descriptives_v2.csv

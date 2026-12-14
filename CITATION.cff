@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the working paper below or the specific OSF record you used. Each research folder contains its own citations."
+title: "Future of Work Lab research archive"
+type: dataset
+authors:
+  - family-names: Rhodes
+    given-names: Eric P.
+repository-code: "https://github.com/secondrealm/future-of-work-lab"
+url: "https://futureofworklab.org/"
+preferred-citation:
+  type: report
+  title: "Measuring the Human Experience of AI in the Workplace"
+  authors:
+    - family-names: Rhodes
+      given-names: Eric P.
+  institution:
+    name: Future of Work Lab
+  year: 2025
+  doi: "10.2139/ssrn.5255065"
+  notes: "Working paper (preprint version)"

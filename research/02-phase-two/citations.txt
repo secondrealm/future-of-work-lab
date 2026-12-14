@@ -1,0 +1,11 @@
+APA
+
+Rhodes, E. P. (2025, May 15). Understanding the Human Side of AI in the Workplace (Phase 2). https://doi.org/10.17605/OSF.IO/HYG9Q
+
+MLA
+
+Rhodes, Eric P. “Understanding the Human Side of AI in the Workplace (phase 2).” OSF, 15 May 2025. Web.
+
+Chicago
+
+Rhodes, Eric P. 2025. “Understanding the Human Side of AI in the Workplace (phase 2).” OSF. May 15. doi:10.17605/OSF.IO/HYG9Q.

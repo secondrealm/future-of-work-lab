@@ -1,0 +1,11 @@
+APA
+
+Rhodes, E. P. (2025, May 4). Understanding AI in the Workplace (Pilot Study). https://doi.org/10.17605/OSF.IO/X8976
+
+MLA
+
+Rhodes, Eric P. “Understanding AI in the Workplace (pilot Study).” OSF, 4 May 2025. Web.
+
+Chicago
+
+Rhodes, Eric P. 2025. “Understanding AI in the Workplace (pilot Study).” OSF. May 4. doi:10.17605/OSF.IO/X8976.
