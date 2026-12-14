@@ -14,7 +14,7 @@ Eric P. Rhodes’s 2025 working paper reports a mixed-methods survey of **299 wo
 
 ## Research records
 
-This GitHub repository brings together the public research materials and the source for [futureofworklab.org](https://futureofworklab.org/). OSF holds the original scholarly records. The four records follow the development of the study.
+This GitHub repository brings together the public research materials and the [website source](website/) for [futureofworklab.org](https://futureofworklab.org/). OSF holds the original scholarly records. The four records follow the development of the study.
 
 | Record | Contents | Original |
 | --- | --- | --- |
