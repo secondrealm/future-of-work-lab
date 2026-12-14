@@ -1,0 +1,3 @@
+# Preserve the original OSF byte streams across platforms.
+raw/*.csv -text
+derived/*.csv -text
