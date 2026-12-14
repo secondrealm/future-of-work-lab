@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://futureofworklab.org/sitemap.xml
