@@ -1,0 +1,14 @@
+# Future of Work Lab
+
+> Eric Rhodes founded this independent research initiative to study how people experience AI and organizational change at work.
+
+## Start here
+
+- [Project overview](https://www.futureofworklab.org/index.md) — Research focus, publications and contact information.
+- [Research and citation guide](https://www.futureofworklab.org/AGENTS.md) — Academic name, sample sizes, source selection, privacy and reuse.
+
+## Research
+
+- [Measuring the Human Experience of AI in the Workplace](https://doi.org/10.2139/ssrn.5255065) — Eric P. Rhodes’s 2025 working paper, a preprint reporting a survey of 299 workers.
+- [OSF project](https://osf.io/txvy6/) — Original working paper record and supporting materials.
+- [Research archive](https://github.com/secondrealm/future-of-work-lab/tree/main/research) — Pilot, Phase 2, preregistration and working paper records with revision histories and citations.

@@ -1,3 +1,19 @@
 {
-  "outputDirectory": "website"
+  "framework": null,
+  "buildCommand": "npm run build",
+  "outputDirectory": "website",
+  "routes": [
+    {
+      "src": "/.*",
+      "has": [{ "type": "header", "key": "user-agent", "value": ".*Claude-Agent.*" }],
+      "status": 403,
+      "headers": { "Cache-Control": "private, no-store" }
+    },
+    {
+      "src": "/(index|AGENTS)[.]md",
+      "headers": { "Content-Type": "text/markdown; charset=utf-8" },
+      "continue": true
+    },
+    { "handle": "filesystem" }
+  ]
 }

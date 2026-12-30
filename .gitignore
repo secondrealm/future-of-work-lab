@@ -22,3 +22,6 @@ node_modules/
 !research/04-working-paper/data/codebook/battery_scale_diagnostics_v2.csv
 !research/04-working-paper/data/codebook/cluster_labeling_key.csv
 !research/04-working-paper/data/codebook/item_descriptives_v2.csv
+
+# Generated from the public homepage
+/website/index.md
